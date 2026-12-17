@@ -78,4 +78,4 @@ series = Oshi no Ko
 why    = the star in her eye. it's also why this page is pink.
 ```
 
-<img width="100%" alt="Hoshino Ruby" src="https://github.com/user-attachments/assets/6cbb84a9-d2d4-4548-9d61-781a0b495960" />
+<img width="100%" alt="Hoshino Ruby" src="assets/ruby-2.jpg" />
