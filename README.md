@@ -16,13 +16,18 @@ hey, I'm Sarthak. I like the parts of a computer most people never look at: the 
   <img alt="boot log: IIT Delhi, research on SVP sieving, kernel modules, CUDA, Goldman Sachs GenAI" src="assets/dmesg-light.svg">
 </picture>
 
-### `$ ls /usr/local/bin`
+### `$ sudo pacman -S sarthak-tools`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pacman-dark.svg">
+  <img alt="pacman installing floating-media-controller, low-battery-red-screen and flowsim" src="assets/pacman-light.svg">
+</picture>
 
 stuff I built because it annoyed me, then shipped so it stops annoying you too.
 
-| binary | what it does |
+| package | what it does |
 |---|---|
-| **[floating-media-controller](https://github.com/sarthak-panda/FloatingMediaController)** | one tiny always-on-top window for everything playing on Windows. per-tab volume, which Windows can't do on its own. on the [Chrome Web Store](https://chromewebstore.google.com/detail/floating-media-controller/ednfbmchhojhghkfbijfmfldjkbhbofb) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/float-media-controller-bridge/). [Linux port](https://github.com/sarthak-panda/FloatingMediaController-Linux) cooking. <br><sub>`C#` `WPF .NET 8` `MV3`</sub> |
+| **[floating-media-controller](https://github.com/sarthak-panda/FloatingMediaController)** | one tiny always-on-top window for everything playing on Windows. per-tab volume, which Windows can't do on its own. on the [Chrome Web Store](https://chromewebstore.google.com/detail/floating-media-controller/ednfbmchhojhghkfbijfmfldjkbhbofb) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/float-media-controller-bridge/). [Linux port](https://github.com/sarthak-panda/FloatingMediaController-Linux) cooking, because I use Arch. <br><sub>`C#` `WPF .NET 8` `MV3`</sub> |
 | **[low-battery-red-screen](https://github.com/sarthak-panda/Low-Battery-Red-Screen-Windows)** | paints every monitor red when you're about to die at 19%. 34 KB, click-through, restarts itself if it crashes. <br><sub>`C` `Win32`</sub> |
 | **[flowsim](https://github.com/sarthak-panda/MSL304-Project)** | how many airport security lanes should be open right now? a discrete-event simulator that answers it with a cost, not a vibe. <br><sub>`C++20` `Docker`</sub> |
 | **[panda-sarthak.com](https://www.panda-sarthak.com/)** | my site, where the stack from user space down to the GPU is a scrollable 3D scene. <br><sub>`three.js`</sub> |
