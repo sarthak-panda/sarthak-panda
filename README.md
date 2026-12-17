@@ -13,13 +13,6 @@ hey, I'm Sarthak. I like the parts of a computer most people never look at: the 
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg"></picture></p>
 
-### `$ dmesg | grep sarthak`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dmesg-dark.svg">
-  <img alt="boot log: IIT Delhi, research on SVP sieving, kernel modules, CUDA, Goldman Sachs GenAI" src="assets/dmesg-light.svg">
-</picture>
-
 ### `$ sudo pacman -S sarthak-tools`
 
 <picture>
