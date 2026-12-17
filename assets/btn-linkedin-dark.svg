@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="52" viewBox="0 0 200 52" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace">
+<style>
+text, tspan { white-space: pre; }
+
+.star { animation: twinkle 2.4s ease-in-out infinite; transform-origin: 30px 26px; }
+@keyframes twinkle { 50% { opacity: 0.45; transform: scale(0.85) rotate(12deg); } }
+</style>
+<rect x="1" y="1" width="198" height="50" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<rect x="12" y="48" width="176" height="3" rx="1.5" fill="#ff6fae"/>
+<g class="star">
+<rect x="28.5" y="15.5" width="3" height="3" fill="#f5c542"/>
+<rect x="28.5" y="18.5" width="3" height="3" fill="#f5c542"/>
+<rect x="25.5" y="21.5" width="3" height="3" fill="#f5c542"/>
+<rect x="28.5" y="21.5" width="3" height="3" fill="#f5c542"/>
+<rect x="31.5" y="21.5" width="3" height="3" fill="#f5c542"/>
+<rect x="19.5" y="24.5" width="3" height="3" fill="#f5c542"/>
+<rect x="22.5" y="24.5" width="3" height="3" fill="#f5c542"/>
+<rect x="25.5" y="24.5" width="3" height="3" fill="#f5c542"/>
+<rect x="28.5" y="24.5" width="3" height="3" fill="#f5c542"/>
+<rect x="31.5" y="24.5" width="3" height="3" fill="#f5c542"/>
+<rect x="34.5" y="24.5" width="3" height="3" fill="#f5c542"/>
+<rect x="37.5" y="24.5" width="3" height="3" fill="#f5c542"/>
+<rect x="25.5" y="27.5" width="3" height="3" fill="#f5c542"/>
+<rect x="28.5" y="27.5" width="3" height="3" fill="#f5c542"/>
+<rect x="31.5" y="27.5" width="3" height="3" fill="#f5c542"/>
+<rect x="22.5" y="30.5" width="3" height="3" fill="#f5c542"/>
+<rect x="25.5" y="30.5" width="3" height="3" fill="#f5c542"/>
+<rect x="31.5" y="30.5" width="3" height="3" fill="#f5c542"/>
+<rect x="34.5" y="30.5" width="3" height="3" fill="#f5c542"/>
+<rect x="19.5" y="33.5" width="3" height="3" fill="#f5c542"/>
+<rect x="37.5" y="33.5" width="3" height="3" fill="#f5c542"/>
+</g>
+<text x="50" y="32" font-size="17" fill="#e6edf3"><tspan fill="#6e7681">~/</tspan>linkedin</text>
+<text x="182" y="32" font-size="16" text-anchor="end" fill="#ff6fae">↗</text>
+</svg>
