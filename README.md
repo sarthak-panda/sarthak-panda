@@ -20,7 +20,7 @@ hey, I'm Sarthak. I like the parts of a computer most people never look at: the 
 
 stuff I built because it annoyed me, then shipped so it stops annoying you too.
 
-| | |
+| binary | what it does |
 |---|---|
 | **[floating-media-controller](https://github.com/sarthak-panda/FloatingMediaController)** | one tiny always-on-top window for everything playing on Windows. per-tab volume, which Windows can't do on its own. on the [Chrome Web Store](https://chromewebstore.google.com/detail/floating-media-controller/ednfbmchhojhghkfbijfmfldjkbhbofb) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/float-media-controller-bridge/). [Linux port](https://github.com/sarthak-panda/FloatingMediaController-Linux) cooking. <br><sub>`C#` `WPF .NET 8` `MV3`</sub> |
 | **[low-battery-red-screen](https://github.com/sarthak-panda/Low-Battery-Red-Screen-Windows)** | paints every monitor red when you're about to die at 19%. 34 KB, click-through, restarts itself if it crashes. <br><sub>`C` `Win32`</sub> |
