@@ -1,3 +1,5 @@
+<a href="https://www.panda-sarthak.com/"><img alt="sarthak panda, with the Arch Linux mark over a night sky" src="assets/banner.svg" width="100%"></a>
+
 <a href="https://www.panda-sarthak.com/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/neofetch-dark.svg">
@@ -9,6 +11,8 @@
 
 hey, I'm Sarthak. I like the parts of a computer most people never look at: the scheduler deciding who runs next, the block layer holding your writes, the GPU warp doing a prefix sum. Lately I've also been teaching LLMs to grade other LLMs.
 
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg"></picture></p>
+
 ### `$ dmesg | grep sarthak`
 
 <picture>
@@ -16,41 +20,49 @@ hey, I'm Sarthak. I like the parts of a computer most people never look at: the 
   <img alt="boot log: IIT Delhi, research on SVP sieving, kernel modules, CUDA, Goldman Sachs GenAI" src="assets/dmesg-light.svg">
 </picture>
 
-### `$ ls /usr/local/bin`
+### `$ sudo pacman -S sarthak-tools`
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/pacman-dark.svg">
+  <img alt="pacman installing floating-media-controller, low-battery-red-screen and flowsim" src="assets/pacman-light.svg">
+</picture>
 
 stuff I built because it annoyed me, then shipped so it stops annoying you too.
 
-| binary | what it does |
-|---|---|
-| **[floating-media-controller](https://github.com/sarthak-panda/FloatingMediaController)** | one tiny always-on-top window for everything playing on Windows. per-tab volume, which Windows can't do on its own. on the [Chrome Web Store](https://chromewebstore.google.com/detail/floating-media-controller/ednfbmchhojhghkfbijfmfldjkbhbofb) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/float-media-controller-bridge/). [Linux port](https://github.com/sarthak-panda/FloatingMediaController-Linux) cooking. <br><sub>`C#` `WPF .NET 8` `MV3`</sub> |
-| **[low-battery-red-screen](https://github.com/sarthak-panda/Low-Battery-Red-Screen-Windows)** | paints every monitor red when you're about to die at 19%. 34 KB, click-through, restarts itself if it crashes. <br><sub>`C` `Win32`</sub> |
-| **[flowsim](https://github.com/sarthak-panda/MSL304-Project)** | how many airport security lanes should be open right now? a discrete-event simulator that answers it with a cost, not a vibe. <br><sub>`C++20` `Docker`</sub> |
-| **[panda-sarthak.com](https://www.panda-sarthak.com/)** | my site, where the stack from user space down to the GPU is a scrollable 3D scene. <br><sub>`three.js`</sub> |
+<p align="center">
+<a href="https://github.com/sarthak-panda/FloatingMediaController"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fmc-dark.svg"><img alt="fmc" width="49%" src="assets/card-fmc-light.svg"></picture></a>
+<a href="https://github.com/sarthak-panda/Low-Battery-Red-Screen-Windows"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lbrs-dark.svg"><img alt="lbrs" width="49%" src="assets/card-lbrs-light.svg"></picture></a>
+<a href="https://github.com/sarthak-panda/MSL304-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-flowsim-dark.svg"><img alt="flowsim" width="49%" src="assets/card-flowsim-light.svg"></picture></a>
+<a href="https://www.panda-sarthak.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-site-dark.svg"><img alt="site" width="49%" src="assets/card-site-light.svg"></picture></a>
+</p>
+
+<sub>floating-media-controller is on the [Chrome Web Store](https://chromewebstore.google.com/detail/floating-media-controller/ednfbmchhojhghkfbijfmfldjkbhbofb) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/float-media-controller-bridge/). the [Linux port](https://github.com/sarthak-panda/FloatingMediaController-Linux) is cooking, because I use Arch.</sub>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg"></picture></p>
 
 ### `$ lsmod`
 
-```
-Module                  Used by
-gang_sched              COL331 (Prof. Smruti Sarangi)
-smart_blk               COL331 (Prof. Smruti Sarangi)
-blelloch_scan           COL380 (Prof. Subodh Kumar)
-tcp_over_udp            Computer Networks (Prof. Tarun Mangla)
-cachesim                Computer Architecture (Prof. Kolin Paul)
-```
+things that run in ring 0, on an SM, or on the wire.
 
-- **[gang_sched](https://github.com/sarthak-panda/Sem6/tree/main/COL331)**: a new Linux scheduling class so HPC threads that need each other run *together*. my own syscalls, IPIs, per-CPU state.
-- **[smart_blk](https://github.com/sarthak-panda/Sem6/tree/main/COL331)**: blk-mq block driver that soaks up writes in a cache and flushes them from a workqueue. resize the cache live through `/proc`.
-- **[blelloch_scan](https://github.com/sarthak-panda/Sem6/tree/main/COL380)**: CUDA matrix rearrangement built on atomic histograms and an in-block upsweep/downsweep scan.
-- **tcp_over_udp**: reliable transport on top of UDP, with Reno and Cubic fighting it out on Mininet.
-- **[cachesim](https://github.com/sarthak-panda/Cache-Simulator)**: m-way set-associative cache simulator, every write policy you'd want.
+<p align="center">
+<a href="https://github.com/sarthak-panda/Sem6/tree/main/COL331"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gang-dark.svg"><img alt="gang" width="49%" src="assets/card-gang-light.svg"></picture></a>
+<a href="https://github.com/sarthak-panda/Sem6/tree/main/COL331"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-blk-dark.svg"><img alt="blk" width="49%" src="assets/card-blk-light.svg"></picture></a>
+<a href="https://github.com/sarthak-panda/Sem6/tree/main/COL380"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scan-dark.svg"><img alt="scan" width="49%" src="assets/card-scan-light.svg"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-tcp-dark.svg"><img alt="tcp" width="49%" src="assets/card-tcp-light.svg"></picture>
+<a href="https://github.com/sarthak-panda/Cache-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cache-dark.svg"><img alt="cache" width="49%" src="assets/card-cache-light.svg"></picture></a>
+<a href="https://github.com/sarthak-panda/RISC-V-Processor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-riscv-dark.svg"><img alt="riscv" width="49%" src="assets/card-riscv-light.svg"></picture></a>
+</p>
 
-also lower down the stack: a [RISC-V processor](https://github.com/sarthak-panda/RISC-V-Processor), an [image filter on an FPGA in VHDL](https://github.com/sarthak-panda/Image-Filter-For-Xilinx-FPGA-Board-in-VHDL), and a [shell in C++](https://github.com/sarthak-panda/codecrafters-shell-cpp).
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg"></picture></p>
 
 ### `$ ls ~/ml`
 
-- **[COL851_Project](https://github.com/sarthak-panda/COL851_Project)**: forecasting Delhi's PM2.5 with Chronos, then benchmarking how fast it can actually serve.
-- **[llm-as-judge-theory](https://github.com/sarthak-panda/llm-as-judge-theory)**: my reading notes on LLM-as-a-judge, from before I built one at work.
-- **[codecrafters-claude-code-python](https://github.com/sarthak-panda/codecrafters-claude-code-python)**: a tiny coding agent, built to see how the loop works.
+<p align="center">
+<a href="https://github.com/sarthak-panda/COL851_Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pm25-dark.svg"><img alt="pm25" width="49%" src="assets/card-pm25-light.svg"></picture></a>
+<a href="https://github.com/sarthak-panda/llm-as-judge-theory"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-judge-dark.svg"><img alt="judge" width="49%" src="assets/card-judge-light.svg"></picture></a>
+<a href="https://github.com/sarthak-panda/codecrafters-claude-code-python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-dark.svg"><img alt="agent" width="49%" src="assets/card-agent-light.svg"></picture></a>
+<a href="https://github.com/sarthak-panda/leetcode-revision"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-lc-dark.svg"><img alt="lc" width="49%" src="assets/card-lc-light.svg"></picture></a>
+</p>
 
 <details>
 <summary><code>$ ls ~/.old</code> (first and second year, kept for nostalgia)</summary>
@@ -63,11 +75,14 @@ also lower down the stack: a [RISC-V processor](https://github.com/sarthak-panda
 [AVL tree visualizer](https://github.com/sarthak-panda/AVL-TREE-VIZUALIZER) ·
 [bigint calculator](https://github.com/sarthak-panda/Unlimited_Int_calculator) ·
 [trading simulator](https://github.com/sarthak-panda/Trading-Simulator-And-Analyzer-COP290-Subtask-2-) ·
-[leetcode, sorted by pattern](https://github.com/sarthak-panda/leetcode-revision)
+[shell in C++](https://github.com/sarthak-panda/codecrafters-shell-cpp) ·
+[image filter on an FPGA](https://github.com/sarthak-panda/Image-Filter-For-Xilinx-FPGA-Board-in-VHDL)
 
 and if you're at IITD: [Sem6](https://github.com/sarthak-panda/Sem6), [sem7](https://github.com/sarthak-panda/sem7) and [OS-Course-IITD](https://github.com/sarthak-panda/OS-Course-IITD) are for you.
 
 </details>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg"></picture></p>
 
 ### `$ cat /etc/oshi.conf`
 

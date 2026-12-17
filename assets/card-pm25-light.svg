@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="160" viewBox="0 0 500 160" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace">
+<style>
+text { white-space: pre; }
+.scan { animation: scan 5s ease-in-out 1.5s infinite; }
+@keyframes scan { 0% { transform: translateX(-140px); } 60%,100% { transform: translateX(520px); } }
+.lid { animation: lid 2.4s ease-in-out 1.5s infinite; transform-box: fill-box; transform-origin: left bottom; }
+@keyframes lid { 0%,55%,100% { transform: rotate(0); } 70% { transform: translateY(-4px) rotate(-14deg); } }
+.sp { opacity: 0; animation: sp 2.4s ease-in-out 1.5s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes sp { 0%,55% { opacity: 0; transform: scale(.3); } 72% { opacity: 1; transform: scale(1) rotate(45deg); } 100% { opacity: 0; transform: scale(.3); } }
+.beat { stroke-dasharray: 1; stroke-dashoffset: 1; animation: beat 1.8s linear 1.5s infinite; }
+@keyframes beat { 70%,100% { stroke-dashoffset: 0; } }
+.pulse { animation: pulse 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes pulse { 50% { transform: scale(1.25); opacity: .7; } }
+.led { animation: led 1.4s steps(1) 1.5s infinite; }
+@keyframes led { 50% { opacity: .25; } }
+</style>
+<defs><linearGradient id="gpm25" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1793d1" stop-opacity="0"/><stop offset=".5" stop-color="#1793d1"/><stop offset="1" stop-color="#d6336c"/></linearGradient><clipPath id="cpm25"><rect width="500" height="160" rx="14"/></clipPath></defs>
+<rect x=".75" y=".75" width="498.5" height="158.5" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<g clip-path="url(#cpm25)"><rect class="scan" x="0" y="157" width="140" height="3" fill="url(#gpm25)"/></g>
+<g transform="translate(24,44)"><path d="M6 10L40 28M6 46L40 28" stroke="#d0d7de" stroke-width="2"/><circle r="3.2" fill="#d6336c"><animateMotion dur="1.8s" repeatCount="indefinite" path="M6 10L40 28"/></circle><circle r="3.2" fill="#a3670b"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite" path="M6 46L40 28"/></circle><circle cx="6" cy="10" r="6" fill="#1793d1"/><circle cx="6" cy="46" r="6" fill="#1793d1"/><circle class="pulse" cx="40" cy="28" r="8" fill="#d6336c"/></g>
+<text x="96" y="42" font-size="19" font-weight="700" fill="#d6336c">pm25-forecast</text>
+<rect x="392.3" y="24" width="89.7" height="22" rx="11" fill="none" stroke="#1a7f37" stroke-opacity=".6"/><circle class="led" cx="403.3" cy="35" r="3.5" fill="#1a7f37"/><text x="411.3" y="39.5" font-size="12" fill="#1a7f37">converged</text>
+<text x="96" y="70" font-size="14" fill="#24292f">forecasting Delhi's PM2.5 with Chronos, then</text>
+<text x="96" y="90" font-size="14" fill="#24292f">benchmarking how fast it can serve.</text>
+<rect x="96" y="128" width="59.8" height="20" rx="10" fill="#1793d1" fill-opacity=".14"/><text x="104" y="142.5" font-size="12" fill="#1793d1">Python</text>
+<rect x="163.8" y="128" width="67.1" height="20" rx="10" fill="#1793d1" fill-opacity=".14"/><text x="171.8" y="142.5" font-size="12" fill="#1793d1">Chronos</text>
+</svg>

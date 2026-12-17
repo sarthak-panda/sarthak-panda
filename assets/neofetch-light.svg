@@ -59,12 +59,13 @@ text, tspan { white-space: pre; }
 </text>
 <text class="info" x="506" y="40"><tspan fill="#d6336c" font-weight="700">sarthak</tspan><tspan fill="#24292f">@</tspan><tspan fill="#a3670b" font-weight="700">iitd</tspan></text>
 <text class="info" x="506" y="62.5" fill="#6e7781">------------</text>
-<text class="info" x="506" y="85.0"><tspan fill="#d6336c" font-weight="700">OS</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">IIT Delhi CSE, B.Tech + M.Tech dual degree</tspan></text>
-<text class="info" x="506" y="107.5"><tspan fill="#d6336c" font-weight="700">Uptime</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">2022 -&gt; 2027 (expected)</tspan></text>
-<text class="info" x="506" y="130.0"><tspan fill="#d6336c" font-weight="700">Host</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">New Delhi, India</tspan></text>
-<text class="info" x="506" y="152.5"><tspan fill="#d6336c" font-weight="700">Kernel</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">linux, with my own gang scheduler patched in</tspan></text>
+<path transform="translate(546,71.5) scale(0.66)" d="M11.39.605C10.376 3.092 9.764 4.72 8.635 7.132c.693.734 1.543 1.589 2.923 2.554-1.484-.61-2.496-1.224-3.252-1.86C6.86 10.842 4.596 15.138 0 23.395c3.612-2.085 6.412-3.37 9.021-3.862a6.61 6.61 0 01-.171-1.547l.003-.115c.058-2.315 1.261-4.095 2.687-3.973 1.426.12 2.534 2.096 2.478 4.409a6.52 6.52 0 01-.146 1.243c2.58.505 5.352 1.787 8.914 3.844-.702-1.293-1.33-2.459-1.929-3.57-.943-.73-1.926-1.682-3.933-2.7131.38.359 2.367.772 3.137 1.234-6.09-11.334-6.582-12.84-8.67-17.74z" fill="#1793d1"/>
+<text class="info" x="506" y="85.0"><tspan fill="#d6336c" font-weight="700">OS</tspan><tspan fill="#6e7781">: </tspan><tspan dx="22" fill="#1793d1" font-weight="700">Arch Linux</tspan><tspan fill="#24292f"> x86_64, btw</tspan></text>
+<text class="info" x="506" y="107.5"><tspan fill="#d6336c" font-weight="700">Host</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">IIT Delhi, CSE B.Tech + M.Tech dual degree</tspan></text>
+<text class="info" x="506" y="130.0"><tspan fill="#d6336c" font-weight="700">Uptime</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">2022 -&gt; 2027 (expected), New Delhi</tspan></text>
+<text class="info" x="506" y="152.5"><tspan fill="#d6336c" font-weight="700">Kernel</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">linux-arch + a gang scheduler I wrote</tspan></text>
 <text class="info" x="506" y="175.0"><tspan fill="#d6336c" font-weight="700">Shell</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">bash. also wrote one in C++</tspan></text>
-<text class="info" x="506" y="197.5"><tspan fill="#d6336c" font-weight="700">Packages</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">50 repos, 1 Chrome + 1 Firefox extension</tspan></text>
+<text class="info" x="506" y="197.5"><tspan fill="#d6336c" font-weight="700">Packages</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">50 (git), 2 (browser addons)</tspan></text>
 <text class="info" x="506" y="220.0"><tspan fill="#d6336c" font-weight="700">CGPA</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">9.05 / 10, department rank 8</tspan></text>
 <text class="info" x="506" y="242.5"><tspan fill="#d6336c" font-weight="700">CPU</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">C, C++, Python, C#, OCaml, VHDL</tspan></text>
 <text class="info" x="506" y="265.0"><tspan fill="#d6336c" font-weight="700">GPU</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#24292f">CUDA, Blelloch scans in shared memory</tspan></text>
@@ -83,7 +84,7 @@ text, tspan { white-space: pre; }
 <rect x="608" y="485.5" width="30" height="16" rx="3" fill="#ff6fae"/>
 <rect x="642" y="485.5" width="30" height="16" rx="3" fill="#ff9e7a"/>
 <rect x="676" y="485.5" width="30" height="16" rx="3" fill="#f5c542"/>
-<rect x="710" y="485.5" width="30" height="16" rx="3" fill="#fff1c1"/>
+<rect x="710" y="485.5" width="30" height="16" rx="3" fill="#1793d1"/>
 <rect x="744" y="485.5" width="30" height="16" rx="3" fill="#ffffff"/>
 <text class="info" x="506" y="529.5"><tspan fill="#1a7f37">sarthak@iitd</tspan><tspan fill="#24292f">:</tspan><tspan fill="#d6336c">~</tspan><tspan fill="#24292f">$ </tspan><tspan class="cursor" fill="#24292f">█</tspan></text>
 </svg>
