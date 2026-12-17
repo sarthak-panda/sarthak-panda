@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="52" viewBox="0 0 200 52" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace">
+<style>
+text, tspan { white-space: pre; }
+
+.star { animation: twinkle 2.4s ease-in-out infinite; transform-origin: 30px 26px; }
+@keyframes twinkle { 50% { opacity: 0.45; transform: scale(0.85) rotate(12deg); } }
+</style>
+<rect x="1" y="1" width="198" height="50" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="12" y="48" width="176" height="3" rx="1.5" fill="#d6336c"/>
+<g class="star">
+<rect x="28.5" y="15.5" width="3" height="3" fill="#a3670b"/>
+<rect x="28.5" y="18.5" width="3" height="3" fill="#a3670b"/>
+<rect x="25.5" y="21.5" width="3" height="3" fill="#a3670b"/>
+<rect x="28.5" y="21.5" width="3" height="3" fill="#a3670b"/>
+<rect x="31.5" y="21.5" width="3" height="3" fill="#a3670b"/>
+<rect x="19.5" y="24.5" width="3" height="3" fill="#a3670b"/>
+<rect x="22.5" y="24.5" width="3" height="3" fill="#a3670b"/>
+<rect x="25.5" y="24.5" width="3" height="3" fill="#a3670b"/>
+<rect x="28.5" y="24.5" width="3" height="3" fill="#a3670b"/>
+<rect x="31.5" y="24.5" width="3" height="3" fill="#a3670b"/>
+<rect x="34.5" y="24.5" width="3" height="3" fill="#a3670b"/>
+<rect x="37.5" y="24.5" width="3" height="3" fill="#a3670b"/>
+<rect x="25.5" y="27.5" width="3" height="3" fill="#a3670b"/>
+<rect x="28.5" y="27.5" width="3" height="3" fill="#a3670b"/>
+<rect x="31.5" y="27.5" width="3" height="3" fill="#a3670b"/>
+<rect x="22.5" y="30.5" width="3" height="3" fill="#a3670b"/>
+<rect x="25.5" y="30.5" width="3" height="3" fill="#a3670b"/>
+<rect x="31.5" y="30.5" width="3" height="3" fill="#a3670b"/>
+<rect x="34.5" y="30.5" width="3" height="3" fill="#a3670b"/>
+<rect x="19.5" y="33.5" width="3" height="3" fill="#a3670b"/>
+<rect x="37.5" y="33.5" width="3" height="3" fill="#a3670b"/>
+</g>
+<text x="50" y="32" font-size="17" fill="#24292f"><tspan fill="#6e7781">~/</tspan>leetcode</text>
+<text x="182" y="32" font-size="16" text-anchor="end" fill="#d6336c">↗</text>
+</svg>
