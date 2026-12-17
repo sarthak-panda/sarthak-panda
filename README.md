@@ -36,8 +36,6 @@ stuff I built because it annoyed me, then shipped so it stops annoying you too.
 <a href="https://www.panda-sarthak.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-site-dark.svg"><img alt="site" width="49%" src="assets/card-site-light.svg"></picture></a>
 </p>
 
-<sub>floating-media-controller is on the [Chrome Web Store](https://chromewebstore.google.com/detail/floating-media-controller/ednfbmchhojhghkfbijfmfldjkbhbofb) and [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/float-media-controller-bridge/). the [Linux port](https://github.com/sarthak-panda/FloatingMediaController-Linux) is cooking, because I use Arch.</sub>
-
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img alt="" src="assets/divider-light.svg"></picture></p>
 
 ### `$ lsmod`
