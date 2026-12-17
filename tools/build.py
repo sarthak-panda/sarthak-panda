@@ -319,6 +319,8 @@ def main():
         (ASSETS / f"pacman-{theme}.svg").write_text(pacman(theme), encoding="utf-8")
         for b in BUTTONS:
             (ASSETS / f"btn-{b}-{theme}.svg").write_text(button(b, theme), encoding="utf-8")
+    import visuals  # imported here because visuals.py imports from this file
+    visuals.build_all()
     print("built", len(list(ASSETS.glob("*.svg"))), "svgs")
 
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="160" viewBox="0 0 500 160" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', 'Liberation Mono', monospace">
+<style>
+text { white-space: pre; }
+.scan { animation: scan 5s ease-in-out 0.76s infinite; }
+@keyframes scan { 0% { transform: translateX(-140px); } 60%,100% { transform: translateX(520px); } }
+.lid { animation: lid 2.4s ease-in-out 0.76s infinite; transform-box: fill-box; transform-origin: left bottom; }
+@keyframes lid { 0%,55%,100% { transform: rotate(0); } 70% { transform: translateY(-4px) rotate(-14deg); } }
+.sp { opacity: 0; animation: sp 2.4s ease-in-out 0.76s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes sp { 0%,55% { opacity: 0; transform: scale(.3); } 72% { opacity: 1; transform: scale(1) rotate(45deg); } 100% { opacity: 0; transform: scale(.3); } }
+.beat { stroke-dasharray: 1; stroke-dashoffset: 1; animation: beat 1.8s linear 0.76s infinite; }
+@keyframes beat { 70%,100% { stroke-dashoffset: 0; } }
+.pulse { animation: pulse 1.8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes pulse { 50% { transform: scale(1.25); opacity: .7; } }
+.led { animation: led 1.4s steps(1) 0.76s infinite; }
+@keyframes led { 50% { opacity: .25; } }
+</style>
+<defs><linearGradient id="gcache" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1793d1" stop-opacity="0"/><stop offset=".5" stop-color="#1793d1"/><stop offset="1" stop-color="#ff6fae"/></linearGradient><clipPath id="ccache"><rect width="500" height="160" rx="14"/></clipPath></defs>
+<rect x=".75" y=".75" width="498.5" height="158.5" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<g clip-path="url(#ccache)"><rect class="scan" x="0" y="157" width="140" height="3" fill="url(#gcache)"/></g>
+<g transform="translate(26,52)"><rect x="6" y="-6" width="3" height="6" fill="#6e7681"/><rect x="6" y="40" width="3" height="6" fill="#6e7681"/><rect x="16" y="-6" width="3" height="6" fill="#6e7681"/><rect x="16" y="40" width="3" height="6" fill="#6e7681"/><rect x="26" y="-6" width="3" height="6" fill="#6e7681"/><rect x="26" y="40" width="3" height="6" fill="#6e7681"/><rect x="36" y="-6" width="3" height="6" fill="#6e7681"/><rect x="36" y="40" width="3" height="6" fill="#6e7681"/><rect x="0" y="0" width="44" height="40" rx="5" fill="none" stroke="#1793d1" stroke-width="2.5"/><path class="beat" pathLength="1" d="M6 22h8l4-10 6 18 4-8h10" fill="none" stroke="#ff6fae" stroke-width="2.2" stroke-linejoin="round"/></g>
+<text x="96" y="42" font-size="19" font-weight="700" fill="#ff6fae">cachesim</text>
+<rect x="414.2" y="24" width="67.8" height="22" rx="11" fill="none" stroke="#3fb950" stroke-opacity=".6"/><circle class="led" cx="425.2" cy="35" r="3.5" fill="#3fb950"/><text x="433.2" y="39.5" font-size="12" fill="#3fb950">loaded</text>
+<text x="96" y="70" font-size="14" fill="#c9d1d9">m-way set-associative cache simulator with</text>
+<text x="96" y="90" font-size="14" fill="#c9d1d9">every write policy you'd want.</text>
+<rect x="96" y="128" width="37.9" height="20" rx="10" fill="#1793d1" fill-opacity=".14"/><text x="104" y="142.5" font-size="12" fill="#1793d1">C++</text>
+</svg>
