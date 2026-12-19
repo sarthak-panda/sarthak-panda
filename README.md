@@ -81,7 +81,6 @@ and if you're at IITD: [Sem6](https://github.com/sarthak-panda/Sem6), [sem7](htt
 [oshi]
 name   = Hoshino Ruby
 series = Oshi no Ko
-why    = the star in her eye. it's also why this page is pink.
 ```
 
 <img width="100%" alt="Hoshino Ruby" src="assets/ruby-2.jpg" />
